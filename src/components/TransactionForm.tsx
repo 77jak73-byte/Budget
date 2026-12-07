@@ -76,7 +76,7 @@ export function TransactionForm({
   return (
     <form
       onSubmit={handleSubmit}
-      className="bg-white dark:bg-gray-800 p-6 rounded-lg shadow space-y-4"
+      className="bg-white dark:bg-slate-800 rounded-2xl shadow-sm border border-slate-100 dark:border-slate-700 p-5 space-y-4"
     >
       <h2 className="text-xl font-semibold">
         {editing ? "Edytuj transakcję" : "Dodaj transakcję"}
@@ -154,7 +154,7 @@ export function TransactionForm({
       <div className="flex gap-3">
         <button
           type="submit"
-          className="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition"
+          className="bg-blue-600 text-white px-5 py-1.5 rounded text-sm hover:bg-blue-700"
         >
           {editing ? "Zapisz zmiany" : "Dodaj"}
         </button>
